@@ -35,8 +35,16 @@ can be diagonalized [(Matrix-Diagonalization) ](https://en.wikipedia.org/wiki/Di
 
 + $\Lambda = L^T f' L$
 
-where the matrix $\Lambda$ is the diagonal matrix and contains the eigenvalues $\lambda_i$ on the diagonal usually denoted as **harmonic frequencies**. The $L$ matrix $(3N \times 3N)$ containes eigenvectors usually called normal modes. In the diagonal matrix $M^{-1/2}$ the elements are the reciprocal square roots of the atomic masses.
+where the matrix $\Lambda$ is the diagonal matrix and contains the eigenvalues $\lambda_i$ on the diagonal usually denoted as **harmonic frequencies**. The $L$ matrix $(3N \times 3N)$ contains eigenvectors usually called **normal modes**. In the diagonal matrix $M^{-1/2}$ the elements are the reciprocal square roots of the atomic masses.
 
 Now the diagonalization can be rewritten using the (not mass-weighted) Cartesian force constant matrix
 
 + $\Lambda = l^T f l$
+
+where one defined $l = M^{-1/2}L$. Now the $l$ matrix contains eigenvectors which can be denoted as mass-weighted normal modes in Cartesian coordinates. Using the **B-Matrix** transformation we can now transform the Cartesian force constant matrix $f$ into the internal force constant matrix $F$ and redefine the diagonalization
+
++ $\Lambda = l^T f l = l^T(B^T F B) l$
+
+now if we define the $D$-matrix as $D = Bl$ this matrix contains eigenvectors that describe the mass-weighted normal modes in internal coordinates. Thus, the diagonalization of the force constant matrix using the $D$-matrix can be written as
+
++ $\Lambda = D^T F D$
