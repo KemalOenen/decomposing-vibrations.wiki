@@ -20,5 +20,5 @@ The potential energy of a given molecule can be approximated by the quadratic fo
 
 Now using the Wilson B-Matrix we defined bevore the matrices can be transformed into each other [(Matrix-Transformation](https://de.wikipedia.org/wiki/Basiswechsel_(Vektorraum))
 
-+ $F = (\tilde{B}^{-1}^T f \tilde{B}^{-1}$
++ $F = (\tilde{B}^{-1})^T f \tilde{B}^{-1}$
 + $f = \tilde{B}^T F \tilde{B}$
