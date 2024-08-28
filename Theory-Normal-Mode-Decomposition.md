@@ -22,3 +22,21 @@ Now using the Wilson B-Matrix we defined bevore the matrices can be transformed 
 
 + $F = (\tilde{B}^{-1})^T f \tilde{B}^{-1}$
 + $f = \tilde{B}^T F \tilde{B}$
+
+Here $\tilde{B}$ is the augmented B-matrix where additional rows are added in order to make the B-matrix quadratic $(3N \times 3N)$. This additional rows represent rotational and translational motions.
+
+# Normal Modes and the Description of normal modes using internal coordinates
+
+The mass-weighted Cartesian force constant matrix
+
++ $f' = (M^{-1/2})^T f M^{-1/2}$
+
+can be diagonalized [(Matrix-Diagonalization) ](https://en.wikipedia.org/wiki/Diagonalizable_matrix)
+
++ $\Lambda = L^T f' L$
+
+where the matrix $\Lambda$ is the diagonal matrix and contains the eigenvalues $\lambda_i$ on the diagonal usually denoted as **harmonic frequencies**. The $L$ matrix $(3N \times 3N)$ containes eigenvectors usually called normal modes. In the diagonal matrix $M^{-1/2}$ the elements are the reciprocal square roots of the atomic masses.
+
+Now the diagonalization can be rewritten using the (not mass-weighted) Cartesian force constant matrix
+
++ $\Lambda = l^T f l$
